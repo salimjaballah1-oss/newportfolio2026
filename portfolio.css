@@ -14,3 +14,21 @@
 .hero h1>span{font-size:.64em;letter-spacing:-.045em;line-height:1.13;margin-top:12px}
 .hero h1>span>span{display:inline}
 .hero .lead{max-width:520px}
+
+/* Portfolio overview — show varied, equally weighted work at first glance. */
+.hero-inner{grid-template-columns:1fr 1.04fr;gap:40px}
+.hero h1>span{font-size:.53em;line-height:1.13}
+.hero-mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;width:100%;min-width:0;align-items:stretch}
+.mosaic-item{display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid #587399;border-radius:12px;background:#1a304f;box-shadow:0 12px 30px #040e2150;transition:transform .18s,border-color .18s}
+.mosaic-item:hover{transform:translateY(-3px);border-color:#9ac8ff}
+.mosaic-image{height:clamp(115px,12vw,175px);display:flex;justify-content:center;align-items:center;background:linear-gradient(145deg,#dae6f5,#b6c8df);overflow:hidden;padding:11px;gap:7px}
+.mosaic-image img{display:block;min-width:0;object-fit:contain;filter:none}
+.mosaic-desktop img{width:100%;height:auto;max-height:100%;border-radius:4px;box-shadow:0 7px 12px #142b5040}
+.mosaic-mobile img{width:auto;height:100%;max-width:45%;border:3px solid #2e405b;border-radius:9px;box-shadow:0 7px 12px #142b5040}
+.mosaic-label{padding:10px 11px;color:#e8f1ff;display:flex;justify-content:space-between;align-items:center;gap:7px;font-size:12px;line-height:1.25;font-weight:650;flex:1}
+.mosaic-label span:last-child{color:#92c4ff}
+.project-card .game-preview{background:linear-gradient(135deg,#29354c,#111b2d)}
+.project-card .game-preview img{max-width:31%;border-color:#111622}
+.timeline-status{display:block;color:#285fae;font-weight:700;font-size:12px}
+@media(max-width:1150px){.hero-inner{gap:24px}.hero h1>span{font-size:.56em}}
+@media(max-width:620px){.hero-inner{grid-template-columns:1fr;gap:26px}.hero-mosaic{gap:9px}.mosaic-image{height:124px;padding:8px}.mosaic-label{font-size:11px;padding:9px 8px}.hero h1>span{font-size:.62em}.hero-mosaic{margin:5px 0 2px}}
