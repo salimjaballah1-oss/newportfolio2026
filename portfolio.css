@@ -32,3 +32,14 @@
 .timeline-status{display:block;color:#285fae;font-weight:700;font-size:12px}
 @media(max-width:1150px){.hero-inner{gap:24px}.hero h1>span{font-size:.56em}}
 @media(max-width:620px){.hero-inner{grid-template-columns:1fr;gap:26px}.hero-mosaic{gap:9px}.mosaic-image{height:124px;padding:8px}.mosaic-label{font-size:11px;padding:9px 8px}.hero h1>span{font-size:.62em}.hero-mosaic{margin:5px 0 2px}}
+
+/* AI skills: one full-width card that preserves the balance of the competency grid. */
+.skill-ai{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.15fr;gap:26px;align-items:start}
+.skill-ai-intro h3{margin-bottom:10px}
+.skill-ai-intro p{margin:0 0 15px}
+.skill-ai-details{display:grid;gap:15px;min-width:0}
+.skill-ai-details h4{margin:0 0 7px;font-size:13px;font-weight:650;letter-spacing:0;color:var(--ink)}
+.ai-projects{display:flex;flex-wrap:wrap;gap:8px 15px}
+.ai-projects a{color:var(--blue);font-size:13px;font-weight:650;text-decoration:none}
+.ai-projects a:hover{text-decoration:underline}
+@media(max-width:620px){.skill-ai{grid-template-columns:1fr;gap:18px}}

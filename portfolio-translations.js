@@ -342,5 +342,16 @@ window.PORTFOLIO_EN_EXTRA = Object.assign(window.PORTFOLIO_EN_EXTRA || {}, {
   "photos.evolution.0.3.t": "HD photo management",
   "photos.evolution.0.4.t": "Redesign and hardening",
   "photos.evolution.1.0": "commits on the project",
-  "vitrine.date": "Individual project"
+  "vitrine.date": "Individual project",
+  "skill.ai.title": "Artificial intelligence & AI-assisted development",
+  "skill.ai.desc": "Use AI as a practical tool: define requirements, guide assistants, integrate AI services and verify results.",
+  "skill.ai.mcp": "MCP Admin project",
+  "skill.ai.photos": "Product photo management",
+  "skill.ai.tools": "Tools",
+  "skill.ai.methods": "Use cases & methods",
+  "skill.ai.agents": "AI agents",
+  "skill.ai.apis": "AI API integration",
+  "skill.ai.generation": "Visual generation",
+  "skill.ai.review": "Code review & testing",
+  "skill.ai.workflow": "AI-assisted automation"
 });
